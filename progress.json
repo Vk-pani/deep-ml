@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T17:20:09.955Z",
+  "generated_at": "2026-12-03T17:36:46.405Z",
   "items": {
     "problem:1234": {
       "kind": "problem",
@@ -52,6 +52,19 @@
       "last_pushed_at": "2026-12-03T17:20:09.379Z",
       "language": "python",
       "lines": 6
+    },
+    "intuition:how-wrong": {
+      "kind": "intuition",
+      "id": "how-wrong",
+      "title": "How wrong is the forecast?",
+      "difficulty": "easy",
+      "category": "Learning from mistakes",
+      "url": "https://www.deep-ml.com/intuition/how-wrong",
+      "path": "intuition/how-wrong-how-wrong-is-the-forecast",
+      "first_solved_at": "2026-12-03T17:36:45.902Z",
+      "last_pushed_at": "2026-12-03T17:36:45.902Z",
+      "language": "python",
+      "lines": 11
     }
   }
 }
