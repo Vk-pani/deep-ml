@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**10** solved · 3 problems · 0 labs · 0 math · 7 intuition
+**11** solved · 3 problems · 0 labs · 1 math · 7 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -15,6 +15,12 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Build a Linear Regression Model with nn.Module](https://www.deep-ml.com/problems/885) | easy | 2026-12-03 | [solution](problems/0885-build-a-linear-regression-model-with-nn-module) |
 | [One SGD Update Step](https://www.deep-ml.com/problems/1234) | easy | 2026-12-03 | [solution](problems/1234-one-sgd-update-step) |
 | [Single Linear Neuron Forward](https://www.deep-ml.com/problems/1224) | easy | 2026-12-03 | [solution](problems/1224-single-linear-neuron-forward) |
+
+## Math
+
+| | Difficulty | Solved | |
+| --- | --- | --- | --- |
+| [ML Workflow Basics](https://www.deep-ml.com/math-problems/30) | easy | 2026-12-04 | [solution](math/0030-ml-workflow-basics) |
 
 ## Intuition
 
