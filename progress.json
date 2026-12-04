@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T12:33:53.370Z",
+  "generated_at": "2026-12-04T15:36:57.607Z",
   "items": {
     "problem:1234": {
       "kind": "problem",
@@ -152,6 +152,19 @@
       "path": "math/0034-least-squares-and-the-normal-equations",
       "first_solved_at": "2026-12-04T12:33:53.231Z",
       "last_pushed_at": "2026-12-04T12:33:53.231Z"
+    },
+    "intuition:wrong-world": {
+      "kind": "intuition",
+      "id": "wrong-world",
+      "title": "Planning for the wrong world",
+      "difficulty": "easy",
+      "category": "Chance and surprise",
+      "url": "https://www.deep-ml.com/intuition/wrong-world",
+      "path": "intuition/wrong-world-planning-for-the-wrong-world",
+      "first_solved_at": "2026-12-04T15:36:57.575Z",
+      "last_pushed_at": "2026-12-04T15:36:57.575Z",
+      "language": "python",
+      "lines": 12
     }
   }
 }
