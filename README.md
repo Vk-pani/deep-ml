@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**17** solved · 4 problems · 2 labs · 2 math · 9 intuition
+**18** solved · 5 problems · 2 labs · 2 math · 9 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -14,6 +14,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | --- | --- | --- | --- |
 | [Build a Linear Regression Model with nn.Module](https://www.deep-ml.com/problems/885) | easy | 2026-12-03 | [solution](problems/0885-build-a-linear-regression-model-with-nn-module) |
 | [Calculate Image Brightness](https://www.deep-ml.com/problems/70) | easy | 2026-12-07 | [solution](problems/0070-calculate-image-brightness) |
+| [Grayscale Image Contrast Calculator](https://www.deep-ml.com/problems/82) | easy | 2026-12-07 | [solution](problems/0082-grayscale-image-contrast-calculator) |
 | [One SGD Update Step](https://www.deep-ml.com/problems/1234) | easy | 2026-12-03 | [solution](problems/1234-one-sgd-update-step) |
 | [Single Linear Neuron Forward](https://www.deep-ml.com/problems/1224) | easy | 2026-12-03 | [solution](problems/1224-single-linear-neuron-forward) |
 
